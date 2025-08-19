@@ -1,0 +1,8 @@
+Tipo_Calculo,Valor_Presente_R$,Valor_Futuro_R$,Taxa_Anual_%,Periodo_Anos
+VF (Tarefa),5000.00,7867.60,12.0,4
+VP (Tarefa),10160.53,18000.00,10.0,6
+VF (Personalizado),100.00,207.36,20.0,4
+VP (Personalizado),434.03,900.00,20.0,4
+VF (Tarefa),5000.00,7867.60,12.0,4
+VP (Tarefa),10160.53,18000.00,10.0,6
+VF (Personalizado),3333333.00,3980173.92,3.0,6
